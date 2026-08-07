@@ -1,0 +1,26 @@
+# Normalize line endings to LF for everything Git treats as text, so a
+# fresh checkout is byte-identical regardless of the contributor's
+# platform or core.autocrlf setting — matches what Prettier expects.
+* text=auto eol=lf
+
+*.js eol=lf
+*.jsx eol=lf
+*.ts eol=lf
+*.tsx eol=lf
+*.mjs eol=lf
+*.cjs eol=lf
+*.json eol=lf
+*.md eol=lf
+*.yml eol=lf
+*.yaml eol=lf
+
+# Genuinely binary assets — leave untouched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
