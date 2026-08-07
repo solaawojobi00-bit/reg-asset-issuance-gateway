@@ -17,7 +17,7 @@ const envSchema = z.object({
   ASSET_CODE: z.string().min(1).max(12).default('REGBOND'),
 
   REDIS_URL: z.string().min(1).default('redis://127.0.0.1:6379'),
-  AUDIT_LIST_KEY: z.string().min(1).default('audit:events'),
+  AUDIT_STREAM_KEY: z.string().min(1).default('audit:events'),
 });
 
 export type Env = z.infer<typeof envSchema>;

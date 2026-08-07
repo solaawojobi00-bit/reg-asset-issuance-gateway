@@ -32,7 +32,7 @@ export class WhitelistRepository {
     const key = entryKey(entry.publicKey);
     await this.redis
       .multi()
-      .hmset(key, {
+      .hset(key, {
         publicKey: entry.publicKey,
         kycStatus: entry.kycStatus,
         addedAt: entry.addedAt,
