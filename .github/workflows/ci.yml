@@ -19,10 +19,10 @@ jobs:
           --health-timeout 5s
           --health-retries 5
     env:
-      # redis-memory-server (a devDependency, used only as a local-dev
-      # fallback in test/helpers/redis.ts) would otherwise try to download
-      # and compile a full Redis Stack on postinstall — skip that and use
-      # the service container above instead.
+      # redis-memory-server (a devDependency used by scripts/demo-e2e.ts,
+      # not by the test suite) would otherwise try to download and compile
+      # a full Redis Stack on postinstall — skip that, the test suite uses
+      # the real redis:7 service container above instead.
       REDISMS_DISABLE_POSTINSTALL: '1'
       TEST_REDIS_URL: redis://localhost:6379
     steps:

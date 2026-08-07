@@ -26,7 +26,7 @@ export function buildContainer(): Container {
   const whitelistRepository = new WhitelistRepository(redis);
   const whitelistService = new WhitelistService(whitelistRepository, kycProvider);
 
-  const auditRepository = new AuditRepository(redis, env.AUDIT_LIST_KEY);
+  const auditRepository = new AuditRepository(redis, env.AUDIT_STREAM_KEY);
 
   const sep8ApproveService = new Sep8ApproveService(
     whitelistService,
